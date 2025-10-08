@@ -2,3 +2,5 @@ Question - What is services in the kubernetes cluster
 Answer-  if we want to expose the application for the external world or for locally than we use the Service ,  types of Service in the kubernetes cluster are given below-
 
 CluserIP - this is the defult services in the kubernetes cluster if during expose we do not pass the any service type than defualt service- clusterIP will be created
+
+Hands On LAB- https://1drv.ms/o/c/ca2e061065603fd1/EtE_YGUQBi4ggMpPAgAAAAABBcdsv9Awcy7Btpv14haAuw
